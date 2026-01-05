@@ -1,0 +1,25 @@
+/**
+ * Custom styles to immediately follow Tailwind's `base` layer
+ */
+
+/**
+ * This uses the background and foreground colors declared in the `theme.json`
+ * file and is applied both to the front end and in the block editor.
+ */
+body {
+	@apply bg-background text-foreground font-sans;
+}
+
+/**
+ * WordPress Admin Bar adjustments
+ * When admin bar is visible, adjust header position
+ */
+.admin-bar #masthead {
+	top: 32px;
+}
+
+@media screen and (max-width: 782px) {
+	.admin-bar #masthead {
+		top: 46px;
+	}
+}

@@ -1,0 +1,59 @@
+/**
+ * Custom styles to immediately follow Tailwind’s `components` layer
+ */
+
+@layer components {
+
+  .page-title,
+  .entry-title {
+    @apply max-w-content mx-auto mb-6 text-3xl font-extrabold text-neutral-900;
+  }
+
+  .entry-meta,
+  .entry-footer,
+  .post-navigation,
+  #comments {
+    @apply max-w-content mx-auto mb-6;
+  }
+
+  .page-content > *,
+  .entry-content > * {
+    /* Content width from the `theme.json` file */
+    @apply max-w-content mx-auto;
+  }
+
+  .entry-content > .alignwide {
+    /* Wide width from the `theme.json` file */
+    @apply max-w-wide;
+  }
+
+  .entry-content > .alignfull {
+    @apply max-w-none;
+  }
+
+  .entry-content > .alignleft {
+    @apply float-left mr-8;
+  }
+
+  .entry-content > .alignright {
+    @apply float-right ml-8;
+  }
+
+  /* Header Navigation - Highlight Contacto in lime green */
+  #primary-menu a[href*="contacto" i],
+  #primary-menu a[href*="#contacto"],
+  #primary-menu .current-menu-item > a,
+  #primary-menu .menu-item:last-child > a {
+    @apply text-lime-600 font-semibold;
+  }
+
+  /* Header Navigation hover states */
+  #primary-menu a:hover:not([href*="contacto" i]) {
+    @apply text-white/80 transition-colors;
+  }
+
+  #primary-menu a[href*="contacto" i]:hover {
+    @apply text-lime-500 transition-colors;
+  }
+
+}
