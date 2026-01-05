@@ -1,0 +1,62 @@
+##################################
+# OS / Editor
+##################################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+##################################
+# Logs
+##################################
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+##################################
+# Node / Tailwind / Build
+##################################
+node_modules/
+dist/
+build/
+.cache/
+.tmp/
+
+##################################
+# Tailwind / PostCSS artifacts
+##################################
+tailwind-intellisense.css
+*.map
+
+##################################
+# WordPress
+##################################
+# No ignores core theme files intentionally
+# Ignore local/dev-only files if appear
+wp-config.php
+
+##################################
+# Environment variables
+##################################
+.env
+.env.*
+!.env.example
+
+##################################
+# IDEs
+##################################
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+##################################
+# Git
+##################################
+.git/
+
+##################################
+# Windows shell junk
+##################################
+ehthumbs.db
+Icon?
