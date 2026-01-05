@@ -1,13 +1,8 @@
----
-
-## **Leonardo Saia**  
-
+# Leonardo Saia
 Software Engineer - Full-Stack / WordPress / Docker  
-
-E-mail: leonmsaia@gmail.com  
-Website: https://leonmsaia.com  
-Telefono: +54 11 2374 7372  
-
+* E-mail: leonmsaia@gmail.com  
+* Website: https://leonmsaia.com  
+* Telefono: +54 11 2374 7372  
 Proyecto desarrollado como parte de un challenge técnico, con foco en buenas prácticas, claridad de código, separación de responsabilidades y reproducibilidad del entorno.
 
 ---
