@@ -60,3 +60,15 @@ wp-config.php
 ##################################
 ehthumbs.db
 Icon?
+
+##################################
+# WP Plugins, Themes, etc.
+##################################
+wp-content/uploads/
+wp-content/plugins/akismet/
+wp-content/plugins/hello.php
+wp-content/plugins/index.php
+wp-content/themes/index.php
+wp-content/themes/twentytwentyfive/
+wp-content/themes/twentytwentyfour/
+wp-content/themes/twentytwentythree/
