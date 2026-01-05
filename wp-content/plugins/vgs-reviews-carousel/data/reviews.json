@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Carlos Javier",
+    "date": "30/01/2024",
+    "rating": 5,
+    "comment": "Me considero un cliente satisfecho. Me asesoraron como ninguna otra empresa. Cumplieron en los tiempos y excelente trato humano.",
+    "avatar": "https://i.pravatar.cc/120?img=12"
+  },
+  {
+    "name": "Carlos Javier",
+    "date": "30/01/2024",
+    "rating": 5,
+    "comment": "Atención muy buena por parte del comercial y entrega muy rápida.",
+    "avatar": "https://i.pravatar.cc/120?img=12"
+  },
+  {
+    "name": "Carlos Javier",
+    "date": "30/01/2024",
+    "rating": 5,
+    "comment": "Necesitaba unos paneles para un trabajo en mi casa, fui de forma particular y me atendieron muy bien y me explicaron todo al detalle, acabe comprando lo que necesita y sin duda volveré.",
+    "avatar": "https://i.pravatar.cc/120?img=12"
+  },
+  {
+    "name": "María López",
+    "date": "12/12/2023",
+    "rating": 4,
+    "comment": "Muy buena calidad. Repetiría sin dudarlo.",
+    "avatar": "https://i.pravatar.cc/120?img=32"
+  }
+]
